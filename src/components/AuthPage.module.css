@@ -1,0 +1,93 @@
+.authContainer {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #FFFBEA;
+  padding: 1rem;
+}
+
+.authBox {
+  background-color: white;
+  padding: 2.5rem;
+  border-radius: 1rem;
+  box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+  width: 100%;
+  max-width: 28rem;
+  text-align: center;
+}
+
+.authTitle {
+  font-size: 1.875rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  color: #EA580C;
+}
+
+.input {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  margin-bottom: 1rem;
+  border-radius: 0.375rem;
+  border: 1px solid #d1d5db;
+  box-sizing: border-box;
+  transition: all 0.2s;
+}
+
+.input:focus {
+  outline: none;
+  border-color: #F97316;
+  box-shadow: 0 0 0 2px rgba(249, 115, 22, 0.2);
+}
+
+.submitButton {
+  width: 100%;
+  padding: 0.75rem;
+  border: none;
+  border-radius: 0.375rem;
+  background-color: #F97316;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.submitButton:hover {
+  background-color: #EA580C;
+}
+
+.submitButton:disabled {
+  background-color: #9ca3af;
+  cursor: not-allowed;
+}
+
+.linksContainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 1.5rem;
+  width: 100%;
+}
+
+.forgotPasswordButton, .toggleButton {
+  background: none;
+  border: none;
+  color: #F97316;
+  cursor: pointer;
+  font-size: 0.875rem;
+  padding: 0;
+  font-weight: 600;
+}
+
+.toggleButton {
+  text-align: right;
+}
+
+.backButton {
+  background: none;
+  border: none;
+  color: #6b7281;
+  cursor: pointer;
+  margin-top: 1rem;
+  font-size: 0.875rem;
+}

@@ -1,0 +1,80 @@
+.pageContainer { max-width: 900px; margin: 2rem auto; padding: 1rem; font-family: sans-serif; position: relative; }
+.backButtonContainer { position: absolute; top: 1rem; left: 1rem; z-index: 10;}
+.backButton { background: #fff; border: 1px solid #d1d5db; color: #4b5563; padding: 0.5rem 1rem; border-radius: 0.375rem; cursor: pointer; font-size: 0.9rem; font-weight: 600; transition: all 0.2s; box-shadow: 0 1px 2px rgba(0,0,0,0.05); }
+.backButton:hover { background-color: #f3f4f6; border-color: #a1a1aa; }
+
+.header { text-align: center; margin-bottom: 2rem; padding-top: 3rem; }
+.header h1 { font-size: 2.5rem; color: #EA580C; }
+.header p { font-size: 1.1rem; color: #4b5563; }
+
+.filtersContainer { margin-top: 1.5rem; display: flex; justify-content: center; align-items: center; gap: 1.5rem; flex-wrap: wrap; }
+.branchSelector { display: inline-flex; background-color: #FEF3C7; border-radius: 9999px; padding: 0.3rem; border: 1px solid #FBBF24; }
+.branchButton, .activeBranchButton { border: none; padding: 0.6rem 1.5rem; font-size: 1rem; font-weight: 600; border-radius: 9999px; cursor: pointer; transition: all 0.2s ease-in-out; }
+.branchButton { background-color: transparent; color: #92400E; }
+.branchButton:hover { background-color: rgba(251, 191, 36, 0.4); }
+.activeBranchButton { background-color: #F97316; color: white; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+
+.dateInputWrapper { position: relative; display: flex; align-items: center; }
+
+/* --- BU BÖLÜM MOBİL UYUMLULUK İÇİN GÜNCELLENDİ --- */
+.dateInputWrapper input[type="date"] {
+  padding: 0.75rem;
+  border: 1px solid #d1d5db;
+  border-radius: 0.375rem;
+  font-size: 1rem;
+  font-family: sans-serif;
+  font-weight: 500;
+  color: #374151;
+  -webkit-appearance: none;
+  appearance: none;
+  min-height: 20px;
+  min-width: 150px;
+  position: relative;
+  background-color: white;
+}
+
+.dateInputWrapper input[type="date"]::before {
+  content: 'Tarih Seçin';
+  position: absolute;
+  left: 12px;
+  color: #9ca3af;
+}
+
+
+.dateInputWrapper input[type="date"]:valid::before {
+  display: none;
+}
+
+
+.dateInputWrapper::after {
+  content: '📅';
+  font-size: 1.2rem;
+  position: absolute;
+  right: 35px;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+.clearDateButton { position: absolute; right: 10px; top: 50%; transform: translateY(-50%); background: #d1d5db; color: white; border: none; border-radius: 50%; width: 22px; height: 22px; display: flex; align-items: center; justify-content: center; font-size: 16px; font-weight: bold; cursor: pointer; line-height: 22px; transition: background-color 0.2s; }
+.clearDateButton:hover { background: #9ca3af; }
+
+.classList { display: grid; gap: 1.5rem; }
+.classCard { background-color: white; border-radius: 0.5rem; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1); overflow: hidden; transition: all 0.2s ease-in-out; border-left: 5px solid transparent; }
+.classCard:hover { transform: translateY(-5px); box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1); border-left-color: #FBBF24; }
+.disabledCard { background-color: #f9fafb; opacity: 0.7; }
+.disabledCard:hover { transform: none; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1); border-left-color: transparent; }
+
+.cardHeader { background-color: #F97316; color: white; padding: 1rem 1.5rem; }
+.cardHeader h2 { margin: 0; font-size: 1.25rem; }
+.instructor { font-size: 0.9rem; opacity: 0.9; }
+.cardBody { padding: 1.5rem; display: grid; gap: 0.75rem; color: #374151; }
+.cardBody p { margin: 0; }
+.cardFooter { display: flex; justify-content: space-between; align-items: center; padding: 1rem 1.5rem; background-color: #f9fafb; border-top: 1px solid #e5e7eb; }
+.availability { font-weight: 600; color: #1f2937; }
+
+.bookButton { background-color: #EA580C; color: white; border: none; padding: 0.6rem 1.2rem; border-radius: 0.375rem; cursor: pointer; font-weight: 600; transition: background-color 0.2s; }
+.bookButton:hover { background-color: #c2410c; }
+.bookButton:disabled { background-color: #9ca3af; cursor: not-allowed; }
+.loading { display: flex; justify-content: center; align-items: center; height: 100vh; font-size: 1.5rem; color: #4b5563; }
+.noClassesText { text-align: center; font-size: 1.1rem; color: #4b5563; padding: 2rem; background-color: #fff; border-radius: 0.5rem; }

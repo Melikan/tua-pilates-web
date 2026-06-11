@@ -1,0 +1,213 @@
+.container { 
+    width: 100%; 
+}
+
+.adminNav { 
+    display: flex; 
+    gap: 0.5rem; 
+    border-bottom: 1px solid #e5e7eb; 
+    margin-bottom: 2rem; 
+    flex-wrap: wrap; 
+}
+
+.adminNav button { 
+    padding: 1rem 1.5rem; 
+    border: none; 
+    background: none; 
+    font-weight: 600; 
+    color: #6b7281; 
+    cursor: pointer; 
+    border-bottom: 2px solid transparent; 
+    transition: all 0.2s; 
+}
+
+.adminNav button:hover { 
+    color: #111827; 
+}
+
+.adminNav button.active { 
+    color: #F97316; 
+    border-bottom-color: #F97316; 
+}
+
+.content { 
+    animation: fadeIn 0.5s ease-in-out; 
+}
+
+@keyframes fadeIn { 
+    from { opacity: 0; transform: translateY(10px); } 
+    to { opacity: 1; transform: translateY(0); } 
+}
+
+.module { 
+    background-color: white; 
+    padding: 2rem; 
+    border-radius: 0.5rem; 
+    box-shadow: 0 1px 3px 0 rgba(0,0,0,0.1); 
+}
+
+.moduleHeader { 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    margin-bottom: 1.5rem; 
+    flex-wrap: wrap; 
+    gap: 1rem; 
+}
+
+.moduleTitle { 
+    font-size: 1.5rem; 
+    margin: 0; 
+    color: #EA580C; 
+}
+
+.searchInput { 
+    width: 100%; 
+    max-width: 300px; 
+    padding: 0.6rem 1rem; 
+    border: 1px solid #d1d5db; 
+    border-radius: 0.375rem; 
+}
+
+.tableContainer { 
+    overflow-x: auto; 
+}
+
+.table { 
+    width: 100%; 
+    border-collapse: collapse; 
+    text-align: left; 
+}
+
+.table th, .table td { 
+    padding: 0.75rem 1rem; 
+    border-bottom: 1px solid #e5e7eb; 
+    vertical-align: middle;
+}
+
+.table th { 
+    background-color: #f9fafb; 
+    font-size: 0.75rem; 
+    text-transform: uppercase; 
+    color: #6b7281; 
+}
+
+.actionsCell { 
+    display: flex; 
+    gap: 0.5rem; 
+    flex-wrap: wrap; 
+}
+
+.actionButton { 
+    border: none; 
+    padding: 0.5rem 0.8rem; 
+    border-radius: 0.375rem; 
+    cursor: pointer; 
+    font-weight: 600; 
+    font-size: 0.875rem; 
+    transition: background-color 0.2s; 
+    white-space: nowrap; 
+}
+
+.assignButton { background-color: #FEF3C7; color: #92400E; }
+.assignButton:hover { background-color: #FDE68A; }
+.manageButton, .editButton { background-color: #FFEDD5; color: #9A3412; }
+.manageButton:hover, .editButton:hover { background-color: #FED7AA; }
+.makeInstructorButton { background-color: #D1FAE5; color: #065F46; }
+.makeInstructorButton:hover { background-color: #A7F3D0; }
+.removeInstructorButton { background-color: #FEF9C3; color: #92400E; }
+.removeInstructorButton:hover { background-color: #FEF08A; }
+.makeAdminButton { background-color: #E0E7FF; color: #3730A3; }
+.makeAdminButton:hover { background-color: #C7D2FE; }
+.removeAdminButton, .deleteButton { background-color: #FEE2E2; color: #991B1B; }
+.removeAdminButton:hover, .deleteButton:hover { background-color: #FECACA; }
+.viewButton { background-color: #E5E7EB; color: #374151; }
+.viewButton:hover { background-color: #D1D5DB; }
+
+.classForm { display: flex; flex-direction: column; gap: 1.5rem; }
+.formRow { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem; }
+.formGroup { display: flex; flex-direction: column; }
+.formGroup label { margin-bottom: 0.5rem; font-weight: 600; color: #374151; }
+.formGroup input, .formGroup select { padding: 0.75rem; border: 1px solid #d1d5db; border-radius: 0.375rem; font-size: 1rem; background-color: white; }
+
+.submitButton { align-self: flex-start; background-color: #F97316; color: white; border: none; padding: 0.75rem 2rem; border-radius: 0.375rem; cursor: pointer; font-weight: 600; font-size: 1rem; transition: background-color 0.2s; }
+.submitButton:hover { background-color: #EA580C; }
+.submitButton:disabled { background-color: #9ca3af; cursor: not-allowed; }
+
+.createClassContainer { display: flex; flex-direction: column; gap: 2rem; }
+.filtersWrapper { display: flex; align-items: center; gap: 1.5rem; flex-wrap: wrap; }
+.toggleContainer { display: flex; align-items: center; gap: 0.5rem; }
+.toggleContainer label { font-weight: 600; font-size: 0.9rem; color: #4b5563; cursor: pointer; }
+.toggleContainer input[type="checkbox"] { width: 18px; height: 18px; cursor: pointer; }
+.dateFilter { display: flex; align-items: center; gap: 1rem; }
+.dateFilter input[type="date"] { padding: 0.5rem; border: 1px solid #d1d5db; border-radius: 0.375rem; font-size: 0.9rem; font-family: sans-serif; }
+.clearFilterButton { background-color: #f3f4f6; color: #4b5563; border: 1px solid #d1d5db; padding: 0.5rem 1rem; border-radius: 0.375rem; font-size: 0.8rem; font-weight: 600; cursor: pointer; transition: background-color 0.2s; }
+.clearFilterButton:hover { background-color: #e5e7eb; }
+
+.statusBadge { padding: 0.25rem 0.6rem; font-size: 0.75rem; font-weight: 600; border-radius: 9999px; white-space: nowrap; }
+.completedBadge { background-color: #f3f4f6; color: #6b7281; }
+.upcomingBadge { background-color: #dcfce7; color: #166534; }
+.pastClassRow { background-color: #f9fafb; color: #9ca3af; }
+
+.branchList { display: flex; flex-direction: column; gap: 0.5rem; margin-bottom: 1.5rem; }
+.branchItem { display: flex; justify-content: space-between; align-items: center; padding: 0.75rem; background-color: #f9fafb; border-radius: 0.375rem; }
+.addBranchForm { display: flex; gap: 1rem; margin-top: 1rem; }
+
+.modalOverlay { position: fixed; top: 0; left: 0; right: 0; bottom: 0; background-color: rgba(0, 0, 0, 0.6); display: flex; align-items: center; justify-content: center; z-index: 1000; }
+.modalContent { background-color: white; padding: 2rem; border-radius: 0.5rem; width: 90%; max-width: 600px; }
+.modalActions { display: flex; justify-content: flex-end; gap: 1rem; margin-top: 1.5rem; }
+.closeButton { background: none; border: none; font-size: 1.5rem; cursor: pointer; color: #9ca3af; }
+.body { margin-top: 1rem; }
+.input { width: 100%; padding: 0.75rem; border: 1px solid #d1d5db; border-radius: 0.375rem; box-sizing: border-box; }
+.header { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #e5e7eb; padding-bottom: 1rem; margin-bottom: 1rem; }
+.packageList { list-style: none; padding: 0; margin: 0; max-height: 250px; overflow-y: auto; }
+.packageItem { display: flex; justify-content: space-between; align-items: center; padding: 1rem; border-bottom: 1px solid #f3f4f6; }
+.packageItem:last-child { border-bottom: none; }
+.packageInfo { display: flex; flex-direction: column; gap: 0.25rem; }
+.packageInfo span { font-size: 0.9rem; }
+.packageActions { display: flex; gap: 0.5rem; align-items: center; }
+.dateInput { padding: 0.5rem; border: 1px solid #d1d5db; border-radius: 0.375rem; }
+.saveButton { background-color: #10b981; color: white; border: none; padding: 0.5rem 1rem; border-radius: 0.375rem; cursor: pointer; }
+.saveButton:disabled { background-color: #9ca3af; cursor: not-allowed; }
+.dangerZone { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid #fee2e2; display: flex; justify-content: flex-end; gap: 1rem; }
+
+.daySelector { display: flex; flex-wrap: wrap; gap: 0.75rem; padding: 0.5rem 0; }
+.dayCheckbox { display: flex; align-items: center; gap: 0.5rem; background-color: #f3f4f6; padding: 0.5rem 1rem; border-radius: 9999px; cursor: pointer; border: 2px solid transparent; transition: all 0.2s; }
+.dayCheckbox input[type="checkbox"] { display: none; }
+.dayCheckbox span { font-weight: 600; color: #4b5563; }
+.dayCheckbox input[type="checkbox"]:checked + span { color: #F97316; }
+.dayCheckbox:has(input:checked) { background-color: #FFEDD5; border-color: #F97316; }
+
+/* --- YENİ EKLENDİ VE GÜNCELLENDİ: Şube Filtresi Stilleri --- */
+.branchSelector { 
+    display: inline-flex; 
+    background-color: #e5e7eb; 
+    border-radius: 9999px; 
+    padding: 0.3rem; 
+    border: 1px solid #d1d5db; 
+}
+
+.branchButton, .activeBranchButton { 
+    border: none; 
+    padding: 0.5rem 1rem; 
+    font-size: 0.875rem; 
+    font-weight: 600; 
+    border-radius: 9999px; 
+    cursor: pointer; 
+    transition: all 0.2s ease-in-out; 
+}
+
+.branchButton { 
+    background-color: transparent; 
+    color: #4b5563; 
+}
+
+.branchButton:hover { 
+    background-color: #d1d5db; 
+}
+
+.activeBranchButton { 
+    background-color: white; 
+    color: #F97316; 
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1); 
+}

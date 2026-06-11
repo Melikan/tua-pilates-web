@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.tuapilatesstudio.com/sitemap.xml

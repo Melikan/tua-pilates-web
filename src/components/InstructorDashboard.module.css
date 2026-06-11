@@ -1,0 +1,66 @@
+.instructorNav {
+  display: flex;
+  gap: 0.5rem;
+  border-bottom: 1px solid #e5e7eb;
+  margin-bottom: 2rem;
+}
+
+.instructorNav button {
+  padding: 1rem 1.5rem;
+  border: none;
+  background: none;
+  font-weight: 600;
+  color: #6b7281;
+  cursor: pointer;
+  position: relative;
+  border-bottom: 2px solid transparent;
+  transition: color 0.2s;
+}
+
+.instructorNav button:hover {
+  color: #111827;
+}
+
+.instructorNav button.active {
+  color: #F97316; /* Sitenin ana turuncu rengi */
+  border-bottom-color: #F97316;
+}
+
+.content {
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Admin panelinden kopyalanan ve eğitmen paneline uyarlanan stiller */
+.module { background-color: white; padding: 2rem; border-radius: 0.5rem; box-shadow: 0 1px 3px 0 rgba(0,0,0,0.1); }
+.moduleTitle { font-size: 1.5rem; margin: 0 0 1.5rem 0; color: #EA580C; } /* Koyu turuncu tema */
+.tableContainer { overflow-x: auto; }
+.table { width: 100%; border-collapse: collapse; text-align: left; }
+.table th, .table td { padding: 0.75rem 1rem; border-bottom: 1px solid #e5e7eb; }
+.table th { background-color: #f9fafb; font-size: 0.75rem; text-transform: uppercase; color: #6b7281; }
+.actionButton { border: none; padding: 0.5rem 0.8rem; border-radius: 0.375rem; cursor: pointer; font-weight: 600; font-size: 0.875rem; transition: background-color 0.2s; white-space: nowrap; }
+.viewButton { background-color: #E0E7FF; color: #3730A3; }
+.viewButton:hover { background-color: #C7D2FE; }
+
+.classForm { display: flex; flex-direction: column; gap: 1.5rem; }
+.formRow { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem; }
+.formGroup { display: flex; flex-direction: column; }
+.formGroup label { margin-bottom: 0.5rem; font-weight: 600; color: #374151; }
+.formGroup input, .formGroup select { padding: 0.75rem; border: 1px solid #d1d5db; border-radius: 0.375rem; font-size: 1rem; background-color: white; }
+
+.submitButton { align-self: flex-start; background-color: #F97316; color: white; border: none; padding: 0.75rem 2rem; border-radius: 0.375rem; cursor: pointer; font-weight: 600; font-size: 1rem; transition: background-color 0.2s; }
+.submitButton:hover { background-color: #EA580C; }
+.submitButton:disabled { background-color: #9ca3af; cursor: not-allowed; }
+
+.daySelector { display: flex; flex-wrap: wrap; gap: 0.75rem; padding: 0.5rem 0; }
+.dayCheckbox { display: flex; align-items: center; gap: 0.5rem; background-color: #f3f4f6; padding: 0.5rem 1rem; border-radius: 9999px; cursor: pointer; border: 2px solid transparent; transition: all 0.2s; }
+.dayCheckbox input[type="checkbox"] { display: none; }
+.dayCheckbox span { font-weight: 600; color: #4b5563; }
+.dayCheckbox input[type="checkbox"]:checked + span { color: #F97316; }
+.dayCheckbox:has(input:checked) { background-color: #FFEDD5; border-color: #F97316; }
+
+.createClassContainer { display: flex; flex-direction: column; gap: 2rem; }

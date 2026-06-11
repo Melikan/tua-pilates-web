@@ -1,0 +1,77 @@
+/* src/components/ConfirmationModal.module.css */
+
+.overlay {
+  position: fixed; 
+  top: 0; 
+  left: 0; 
+  right: 0; 
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.6);
+  display: flex; 
+  align-items: center; 
+  justify-content: center;
+  
+  /* --- ANA DEĞİŞİKLİK BURADA --- */
+  /* Bu değer, Katılımcı Listesi'nin z-index'inden (1050) daha yüksek olmalıdır. */
+  z-index: 1100;
+  
+  animation: fadeIn 0.2s ease;
+}
+
+.modal {
+  background-color: white;
+  padding: 2rem;
+  border-radius: 0.5rem;
+  width: 90%;
+  max-width: 400px;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3); /* Daha belirgin olması için gölge eklendi */
+}
+
+.body p {
+  font-size: 1.125rem;
+  color: #374151;
+  margin: 0 0 2rem 0;
+  line-height: 1.6; /* Okunabilirliği artırmak için satır aralığı eklendi */
+}
+
+.footer {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.button {
+  padding: 0.75rem 1.5rem; /* Butonları biraz büyüttük */
+  border: none;
+  border-radius: 0.375rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-size: 0.95rem; /* Yazı fontunu ayarladık */
+}
+
+.cancelButton {
+  background-color: #e5e7eb;
+  color: #374151;
+}
+
+.cancelButton:hover {
+  background-color: #d1d5db;
+}
+
+/* Onay butonunu, tehlikeli bir işlem olduğunu belli etmek için kırmızı yaptık */
+.confirmButton {
+  background-color: #dc2626; /* Kırmızı */
+  color: white;
+}
+
+.confirmButton:hover {
+  background-color: #b91c1c; /* Koyu Kırmızı */
+}
+
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}

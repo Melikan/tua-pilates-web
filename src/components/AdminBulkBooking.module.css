@@ -1,0 +1,107 @@
+/* src/components/AdminBulkBooking.module.css */
+
+/* --- Ana Konteyner --- */
+.container {
+    padding: 2rem 2.5rem; /* İç boşlukları artırdık */
+    max-width: 700px; /* Genişliği biraz artırdık */
+    margin: 2rem auto;
+    background-color: #ffffff; /* Tam beyaz arka plan */
+    border-radius: 12px; /* Daha yuvarlak kenarlar */
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08); /* Daha yumuşak ve belirgin gölge */
+    border: 1px solid #e9ecef; /* İnce bir çerçeve */
+}
+
+/* --- Başlık Stili --- */
+.container h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+    font-size: 1.8rem;
+    color: #343a40;
+    font-weight: 600;
+}
+
+/* --- Form Grupları --- */
+.formGroup {
+    margin-bottom: 1.75rem;
+}
+
+.formGroup label {
+    display: block;
+    margin-bottom: 0.6rem;
+    font-weight: 500; /* Daha ince bir font ağırlığı */
+    color: #495057;
+    font-size: 0.95rem;
+}
+
+/* --- Tüm Input ve Select Alanları --- */
+.formGroup select, .formGroup input {
+    width: 100%;
+    padding: 0.85rem 1rem;
+    border: 1px solid #ced4da;
+    border-radius: 8px; /* Daha yuvarlak */
+    font-size: 1rem;
+    color: #495057;
+    background-color: #f8f9fa; /* Hafif kirli beyaz arka plan */
+    transition: border-color 0.2s ease, box-shadow 0.2s ease; /* Yumuşak geçiş efekti */
+}
+
+/* Tıklandığında (focus) stil değişimi */
+.formGroup select:focus, .formGroup input:focus {
+    outline: none;
+    border-color: #ff8a80; /* Ana renkle uyumlu çerçeve */
+    box-shadow: 0 0 0 3px rgba(255, 111, 97, 0.2); /* Dışarıya hafif bir parlama */
+}
+
+/* --- Ana Buton --- */
+.submitButton {
+    width: 100%;
+    padding: 1rem;
+    background-color: #ff6f61;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: 600; /* Daha belirgin font */
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease; /* Geçişlere transform ekledik */
+}
+
+.submitButton:hover:not(:disabled) {
+    background-color: #e65a50;
+    transform: translateY(-2px); /* Buton yukarı hafifçe kalksın */
+}
+
+.submitButton:active:not(:disabled) {
+    transform: translateY(0); /* Tıklama anında eski yerine gelsin */
+}
+
+.submitButton:disabled {
+    background-color: #e9ecef;
+    color: #6c757d;
+    cursor: not-allowed;
+}
+
+/* --- Geri Bildirim Mesajları --- */
+.message {
+    margin-top: 1.5rem;
+    padding: 1rem;
+    text-align: center;
+    font-weight: 500;
+    border-radius: 8px;
+    border-style: solid;
+    border-width: 1px;
+}
+
+/* Yeni: Hata mesajı için özel stil */
+.error {
+    background-color: #fff5f5;
+    color: #c53030;
+    border-color: #fc8181;
+}
+
+/* Yeni: Başarı mesajı için özel stil */
+.success {
+    background-color: #f0fff4;
+    color: #2f855a;
+    border-color: #9ae6b4;
+}
